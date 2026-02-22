@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.6.33829.357
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{3ACA4DF9-2BDD-4E9C-AF8D-8EFE699E4147}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{98533B29-8CE3-47DE-A508-50445418E1F2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "doc", "doc", "{4480A097-66A0-4F84-AC38-CA0D2097D447}"
+	ProjectSection(SolutionItems) = preProject
+		doc\README.md = doc\README.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "deploy", "deploy", "{8802B5AE-68E5-46BE-B061-344CA06BAE26}"
+	ProjectSection(SolutionItems) = preProject
+		deploy\build.yaml = deploy\build.yaml
+		deploy\pipeline.yaml = deploy\pipeline.yaml
+		deploy\release.yaml = deploy\release.yaml
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "infra", "infra", "{0D4842E9-425F-4DF8-961F-7ACEF338B159}"
+	ProjectSection(SolutionItems) = preProject
+		infra\mktg-showcase-notification-processing-dev-deployment-scripts.ps1 = infra\mktg-showcase-notification-processing-dev-deployment-scripts.ps1
+		infra\mktg-showcase-notification-processing-main-dev.bicepparam = infra\mktg-showcase-notification-processing-main-dev.bicepparam
+		infra\mktg-showcase-notification-processing-main.bicep = infra\mktg-showcase-notification-processing-main.bicep
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AzureFuncs.NotificationFunctions", "src\AzureFuncs.NotificationFunctions\AzureFuncs.NotificationFunctions.csproj", "{A050B5EE-5E80-47AC-B34F-1A0BD8BADC4E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "templates", "templates", "{3A331C66-FEE6-4236-8A02-32B3F704FD96}"
+	ProjectSection(SolutionItems) = preProject
+		infra\templates\azure-service-bus-role-assignments.bicep = infra\templates\azure-service-bus-role-assignments.bicep
+		infra\templates\azure-service-bus.bicep = infra\templates\azure-service-bus.bicep
+		infra\templates\function-app.bicep = infra\templates\function-app.bicep
+		infra\templates\hosting-plan.bicep = infra\templates\hosting-plan.bicep
+		infra\templates\storage-account.bicep = infra\templates\storage-account.bicep
+		infra\templates\storage-accounts-role-assignments.bicep = infra\templates\storage-accounts-role-assignments.bicep
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A050B5EE-5E80-47AC-B34F-1A0BD8BADC4E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A050B5EE-5E80-47AC-B34F-1A0BD8BADC4E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A050B5EE-5E80-47AC-B34F-1A0BD8BADC4E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A050B5EE-5E80-47AC-B34F-1A0BD8BADC4E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A050B5EE-5E80-47AC-B34F-1A0BD8BADC4E} = {3ACA4DF9-2BDD-4E9C-AF8D-8EFE699E4147}
+		{3A331C66-FEE6-4236-8A02-32B3F704FD96} = {0D4842E9-425F-4DF8-961F-7ACEF338B159}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EE968522-D7F1-4099-B71B-2CC65CF40413}
+	EndGlobalSection
+EndGlobal

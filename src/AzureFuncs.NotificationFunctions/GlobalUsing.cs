@@ -1,0 +1,19 @@
+﻿global using Azure.Identity;
+global using Azure.Messaging.ServiceBus;
+global using AzureFuncs.NotificationFunctions.Configs;
+global using AzureFuncs.NotificationFunctions.Extensions;
+global using AzureFuncs.NotificationFunctions.Infrastructure;
+global using AzureFuncs.NotificationFunctions.Models;
+global using AzureFuncs.NotificationFunctions.Services;
+global using Bogus;
+global using Microsoft.Azure.Functions.Worker;
+global using Microsoft.Extensions.Azure;
+global using Microsoft.Extensions.Configuration;
+global using Microsoft.Extensions.DependencyInjection;
+global using Microsoft.Extensions.Hosting;
+global using Microsoft.Extensions.Logging;
+global using Microsoft.Extensions.Options;
+global using System.Net.Mime;
+global using System.Text.Json;
+global using System.Text.Json.Serialization;
+

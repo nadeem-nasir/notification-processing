@@ -1,0 +1,16 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "AzureWebJobs.SendNotificationsToQueueUsingServiceBusOutput.Disabled": false,
+    "AzureWebJobs.SendNotifications.Disabled": true,
+    "ServiceBusConfig:Topic": "sbt-notifications",
+    "ServiceBusConfig:EmailSubscriptionName": "email",
+    "ServiceBusConfig:SMSSubscriptionName": "sms",
+    "ServiceBusConfig:PushSubscriptionName": "push",
+    "ServiceBusConfig:OrderQueueName": "sbq-order",
+    "ServiceBusConnection:FullyQualifiedNamespace": "sbns-showcase-notifications-dev-we-01.servicebus.windows.net"
+
+  }
+}
